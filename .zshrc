@@ -56,7 +56,7 @@ lookup() {dig -x `dig +short $*`}
 p() {
     if [ -z "$*" ]
     then
-        python -m IPython
+        python -m IPython || python
     else
         python -q $*
     fi
